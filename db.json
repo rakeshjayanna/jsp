@@ -1,0 +1,32 @@
+{
+  "jobs": [
+    {
+      "id": "1",
+      "title": "Frontend Developer",
+      "company": "Google",
+      "location": "Bangalore",
+      "salary": "₹12 LPA",
+      "description": "Work with React and modern frontend technologies to build highly scalable web applications. Collaborate with designers and backend engineers to create seamless user experiences. Focus on performance optimization, accessibility, and responsive design for millions of global users.",
+      "link": "https://careers.google.com/jobs/results/"
+    },
+    {
+      "id": "6",
+      "title": "Java Developer",
+      "company": "Oracle",
+      "location": "Bangalore",
+      "salary": "₹13 LPA",
+      "description": "Develop enterprise-grade backend services using Java, Spring Boot, and REST APIs. Collaborate with global engineering teams to deliver reliable cloud-based applications. Focus on performance optimization and secure software design.",
+      "link": "https://careers.oracle.com/"
+    },
+    {
+      "id": "7",
+      "title": "React Developer",
+      "company": "Netflix",
+      "location": "Remote",
+      "salary": "₹20 LPA",
+      "description": "Build highly interactive user interfaces for streaming platforms using React and modern JavaScript frameworks. Work with design and product teams to enhance user engagement. Optimize frontend performance and ensure cross-platform compatibility.",
+      "link": "https://jobs.netflix.com/"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
